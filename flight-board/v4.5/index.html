@@ -164,7 +164,7 @@ function mount(){
  controls(true);bind();
  if(cache&&Date.now()-stamp<300000)render();
  target.parentNode.insertBefore(host,target);
- if(getComputedStyle(root.querySelector('.sky')).height==='0px'||getComputedStyle(root.querySelector('#origin')).display!=='block')throw Error('style');
+ if(getComputedStyle(root.querySelector('.sky')).height==='0px'||getComputedStyle(root.querySelector('#origin')).display==='none')throw Error('style');
  target.style.setProperty('display','none','important');active=true;indicator();refresh()
 }
 function scan(){
